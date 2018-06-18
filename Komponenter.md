@@ -1,4 +1,4 @@
-## Controller
+### Controller
 
 * nRF24L01+
 * Atmega328p
@@ -20,7 +20,7 @@
 * 9v batteri
 * 3D-printet casing
 
-## Drone
+### Drone
 
 * MPU6050
 * nRF24L01+
